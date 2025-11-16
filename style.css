@@ -1,0 +1,71 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+body{
+  background: #040b4b;
+}
+.container{
+  margin: 160px auto;
+  background: #fff;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 500px;
+  padding: 10px 20px;
+  border-radius: 7px;
+}
+.container h1{
+  color: #040b4b;
+  margin-left: 85px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+.container img{
+  width: 30px;
+}
+.container .password img{
+  margin-top: 10px;
+  cursor: pointer;
+}
+.container .email img{
+  margin-bottom: 20px;
+}
+.email{
+  display: flex;
+}
+.password{
+  display: flex;
+}
+.container .email input{
+  width: 100%;
+  padding: 10px 0;
+  outline: 0;
+  border: 0;
+  color: #555;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+.container .password input{
+  width: 100%;
+  padding: 10px 0;
+  outline: 0;
+  border: 0;
+  color: #555;
+  font-size: 25px;
+  margin-top: 10px;
+}
+.container button{
+  margin-left: 195px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+  padding: 8px 10px;
+  color: #f0dcdc;
+  background: #040b4b;
+  outline: 0;
+  border: 0;
+  width: 90px;
+}
